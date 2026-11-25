@@ -35,13 +35,14 @@ primary submission.
 | 2026-11-25 | Static audit of `internal/api/`, `internal/service/mcp/`, `internal/service/config/` completed |
 | 2026-11-25T18:59Z | MCPJUNGLE-2026-01 verified end-to-end on live instance (init → admin token → client → stdio server → `id` as service user); transcript `evidence/evidence-init.txt` |
 | 2026-11-25T19:02Z | Dev-mode variant verified (`mode=development` → permanent unauthenticated access); transcript `evidence/evidence-devmode.txt` |
-| 2026-11-25 | Upstream HEAD re-verified still vulnerable at `5676b76`; no `SECURITY.md`, no GitHub private vulnerability reporting, no `security.txt` found — vendor contact pending |
+| 2026-11-25 | Upstream HEAD re-verified still vulnerable at `5676b76`; no `SECURITY.md`, no GitHub private vulnerability reporting, no `security.txt` found |
+| 2026-11-25T20:27:40Z | Private vulnerability report emailed to maintainer `duaraghav8@protonmail.com` with `mcpjungle-init-rce-cve-ready.zip` attached — archive: [`disclosure/sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml`](disclosure/sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml) ([contact log](disclosure/contact-log.md)) |
 
 ## Vulnerabilities found
 
 | ID | Severity | CVSS 3.1 | CWE | Status |
 |---|---|---|---|---|
-| MCPJUNGLE-2026-01 | Critical | 9.8 `AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H` | CWE-306, CWE-284 | Verified; vendor contact pending |
+| MCPJUNGLE-2026-01 | Critical | 9.8 `AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H` | CWE-306, CWE-284 | Verified; vendor notified 2026-11-25T20:27Z, awaiting response |
 | MCPJUNGLE-2026-02 | Medium-Low | ~4.3 `AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N` | CWE-863 | Verified by code path; lower priority |
 
 ## The bug, simply
@@ -98,18 +99,23 @@ prints only "don't forget to initialize it" and keeps serving traffic.
 | Engagement dir | local audit workspace (`mcpjungle-audit`) |
 | Generated | 2026-11-25 (UTC) |
 | Scope | `internal/api/` routes+middleware+handlers, `internal/service/mcp/`, `internal/service/toolgroup/`, `internal/service/config/`, `internal/model/`, `cmd/start.go` |
-| Status | Verified end-to-end; disclosure pending |
+| Status | Verified end-to-end; vendor notified 2026-11-25, awaiting response |
 | Full report | `report.md` |
 
 ## Disclosure status
 
 Vendor contact channel: MCPJungle publishes **no `SECURITY.md`, no GitHub
 private vulnerability reporting, and no `security.txt`** (checked 2026-11-25).
-Planned channel: **private maintainer contact first** (org members
-`duaraghav8`, `nishchaldua`; commit-history email `duaraghav8@protonmail.com`)
-— not a public GitHub issue — then VulnCheck + Vulners CNA per
-coordinated-disclosure workflow. This repository will be flipped public after
-vendor notification and CNA submission.
+
+**2026-11-25T20:27:40Z** — private vulnerability report sent by email to
+maintainer `duaraghav8@protonmail.com` (Raghav Dua) with the sanitized
+submission ZIP attached. Sent-message archive and Message-ID recorded in
+[`disclosure/contact-log.md`](disclosure/contact-log.md) and
+[`disclosure/sent/`](disclosure/sent/). Requested: acknowledgment within 7
+days; proposed remediation window 90 days (or by mutual agreement) before
+VulnCheck + Vulners CNA submission and public flip of this repository.
+Second maintainer `nishchaldua` has no published contact and was not
+contacted.
 
 ## Reproduce
 
@@ -152,6 +158,7 @@ curl -X POST http://target:8080/api/v0/servers \
 - `evidence/` — verified transcripts + `SHA256SUMS`
 - `cve-submission/` — VulnCheck/GitHub-advisory pack (`advisory.md`,
   `attack-path-simple.md`, `range-verification.txt`, `MANIFEST.txt`, `pocs/`)
+- `disclosure/` — `contact-log.md` + `sent/` archived vendor `.eml` + `SHA256SUMS`
 
 ## License
 

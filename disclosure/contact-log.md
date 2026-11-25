@@ -1,0 +1,21 @@
+# Disclosure contact log — MCPJUNGLE-2026-01
+
+Single source of truth for outbound disclosure contacts. Authoritative for
+Message-IDs and sha256 of sent archives.
+
+| Date (UTC) | Channel | To | Message-ID | Attachment sha256 | Archive |
+|---|---|---|---|---|---|
+| 2026-11-25T20:27:40Z | Email (ProtonMail) | `duaraghav8@protonmail.com` (Raghav Dua, MCPJungle maintainer) | `<DW_BquCtekSdMxAtBONgXsLg02_oH5_LIXal6cbdhEyToQ5KW9JQ_eiqdzf_mw1Gn_QWkYO2E38ir0E80atVtCJwd2Fa-TMikWS7iZo0C9c=@protonmail.com>` | eml `7b3d84a8…ad7f51`; zip `d495544a…ed4df` | [`sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml`](sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml) |
+
+## Notes
+
+- Subject: "Security vulnerability report — unauthenticated `POST /init`
+  allows remote takeover and RCE (Critical, CVSS 9.8)"
+- Attachment: `mcpjungle-init-rce-cve-ready.zip`
+  (sha256 `d495544a93add639da5d7dccf05897cf0c98cd0ca1431ec957590348a7ced4df`)
+- No `SECURITY.md`, GitHub private vulnerability reporting, or `security.txt`
+  exists upstream — private maintainer email is the correct first channel.
+- Second maintainer `nishchaldua` has no published contact; not contacted.
+- Awaiting acknowledgment (requested: 7 days) and remediation window
+  (proposed: 90 days or by mutual agreement) before CNA submission
+  (VulnCheck + Vulners) and public flip of this repository.
