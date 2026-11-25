@@ -111,9 +111,11 @@ private vulnerability reporting, and no `security.txt`** (checked 2026-11-25).
 maintainer `duaraghav8@protonmail.com` (Raghav Dua) with the sanitized
 submission ZIP attached. Sent-message archive and Message-ID recorded in
 [`disclosure/contact-log.md`](disclosure/contact-log.md) and
-[`disclosure/sent/`](disclosure/sent/). Requested: acknowledgment within 7
-days; proposed remediation window 90 days (or by mutual agreement) before
-VulnCheck + Vulners CNA submission and public flip of this repository.
+[`disclosure/sent/`](disclosure/sent/). Email requested acknowledgment within
+7 days; internal policy caps the wait at **5 days** — vendor follow-up due
+2026-11-30 if no response. Proposed remediation window 90 days (or by mutual
+agreement) before VulnCheck + Vulners CNA submission and public flip of this
+repository.
 Second maintainer `nishchaldua` has no published contact and was not
 contacted.
 

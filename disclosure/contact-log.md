@@ -16,6 +16,8 @@ Message-IDs and sha256 of sent archives.
 - No `SECURITY.md`, GitHub private vulnerability reporting, or `security.txt`
   exists upstream — private maintainer email is the correct first channel.
 - Second maintainer `nishchaldua` has no published contact; not contacted.
-- Awaiting acknowledgment (requested: 7 days) and remediation window
-  (proposed: 90 days or by mutual agreement) before CNA submission
-  (VulnCheck + Vulners) and public flip of this repository.
+- Awaiting acknowledgment. Sent email requested 7 days; internal policy is
+  **5 days max wait** — follow up with the vendor on 2026-11-30 if no
+  response. Remediation window proposed: 90 days or by mutual agreement,
+  before CNA submission (VulnCheck + Vulners) and public flip of this
+  repository.
