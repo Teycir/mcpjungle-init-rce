@@ -115,7 +115,7 @@ submission ZIP attached. Sent-message archive and Message-ID recorded in
 [`disclosure/contact-log.md`](disclosure/contact-log.md) and
 [`disclosure/sent/`](disclosure/sent/). The sent email stated no deadline
 (verified against the archived `.eml`); internal policy caps the wait at
-**5 days** — vendor follow-up due 2026-11-30 if no response. There is
+**4 days** — vendor follow-up due 2026-11-29T20:27Z if no response. There is
 **no 90-day embargo and no remediation window**: once that wait expires
 without a response, the report goes to VulnCheck and the Vulners CNA and
 this repository is published, fix or no fix.
