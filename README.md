@@ -16,6 +16,7 @@ primary submission.
 
 ## Contents
 
+- [Timeline](#timeline)
 - [The bug, simply](#the-bug-simply)
 - [Attack path](#attack-path)
 - [Potential harm](#potential-harm)
@@ -37,6 +38,7 @@ primary submission.
 | 2026-11-25T19:02Z | Dev-mode variant verified (`mode=development` → permanent unauthenticated access); transcript `evidence/evidence-devmode.txt` |
 | 2026-11-25 | Upstream HEAD re-verified still vulnerable at `5676b76`; no `SECURITY.md`, no GitHub private vulnerability reporting, no `security.txt` found |
 | 2026-11-25T20:27:40Z | Private vulnerability report emailed to maintainer `duaraghav8@protonmail.com` with `mcpjungle-init-rce-cve-ready.zip` attached — archive: [`disclosure/sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml`](disclosure/sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml) ([contact log](disclosure/contact-log.md)) |
+| 2026-11-28 | Upstream re-checked before publication: `main` is still `5676b76` — 0 commits since the audited commit — and the latest release is still `0.4.7`. No fix has been published | GitHub API |
 
 ## Vulnerabilities found
 
