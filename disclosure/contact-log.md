@@ -19,6 +19,6 @@ Message-IDs and sha256 of sent archives.
 - Awaiting acknowledgment. The sent email stated **no deadline and no
   remediation window** (verified against the archived `.eml` body). Internal
   policy: **5 days max wait** — follow up with the vendor on 2026-11-30 if
-  no response; internal remediation window target 90 days (or by mutual
-  agreement) before CNA submission (VulnCheck + Vulners) and public flip of
-  this repository.
+  no response. There is no 90-day embargo and no remediation window: once
+  that wait expires unanswered, the pack goes to the CNAs (VulnCheck +
+  Vulners) and this repository is published.
