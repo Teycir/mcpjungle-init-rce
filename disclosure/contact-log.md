@@ -30,4 +30,4 @@ Message-IDs and sha256 of sent archives.
   remediation window** (verified against the archived `.eml` body). Internal
   policy: **4 days max wait** — follow up with the vendor on 2026-11-29T20:27Z if
   no response. There is no 90-day embargo and no remediation window: once
-  that wait expires unanswered, the pack goes to the CNAs (VulnCheck) and this repository is published.
+  that wait expires unanswered, the pack goes to VulnCheck and this repository is published.
