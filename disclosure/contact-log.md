@@ -9,6 +9,11 @@ Message-IDs and sha256 of sent archives.
 
 ## Notes
 
+- **Published 2026-11-29T14:36Z** at
+  <https://github.com/Teycir/mcpjungle-init-rce>, as the public reference for
+  the VulnCheck submission. This is ahead of the 2026-11-29T20:27Z follow-up
+  date; no vendor response had been received, and the decision to publish was
+  the reporter's.
 - **VulnCheck is the only CNA involved.** No other CNA has been contacted and no
   CVE ID has been requested anywhere else, so there is no duplicate assignment
   request to disclose on the VulnCheck form.
