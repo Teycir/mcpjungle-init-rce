@@ -118,7 +118,7 @@ submission ZIP attached. Sent-message archive and Message-ID recorded in
 (verified against the archived `.eml`); internal policy caps the wait at
 **4 days** — vendor follow-up due 2026-11-29T20:27Z if no response. There is
 **no 90-day embargo and no remediation window**: once that wait expires
-without a response, the report goes to VulnCheck and the Vulners CNA and
+without a response, the report goes to VulnCheck, the only CNA involved, and
 this repository is published, fix or no fix.
 Second maintainer `nishchaldua` has no published contact and was not
 contacted.
