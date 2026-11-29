@@ -38,13 +38,14 @@ primary submission.
 | 2026-11-25T19:02Z | Dev-mode variant verified (`mode=development` → permanent unauthenticated access); transcript `evidence/evidence-devmode.txt` |
 | 2026-11-25 | Upstream HEAD re-verified still vulnerable at `5676b76`; no `SECURITY.md`, no GitHub private vulnerability reporting, no `security.txt` found |
 | 2026-11-25T20:27:40Z | Private vulnerability report emailed to maintainer `duaraghav8@protonmail.com` with `mcpjungle-init-rce-cve-ready.zip` attached — archive: [`disclosure/sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml`](disclosure/sent/20261125T202740Z-vendor-mcpjungle-init-rce.eml) ([contact log](disclosure/contact-log.md)) |
+| 2026-11-29 | Severity re-scored conservatively: **8.1** `AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H` instead of 9.8, because exploitation requires an uninitialized instance (`AC:H`). Rationale table in `cve-submission/advisory.md` |
 | 2026-11-28 | Upstream re-checked before publication: `main` is still `5676b76` — 0 commits since the audited commit — and the latest release is still `0.4.7`. No fix has been published | GitHub API |
 
 ## Vulnerabilities found
 
 | ID | Severity | CVSS 3.1 | CWE | Status |
 |---|---|---|---|---|
-| MCPJUNGLE-2026-01 | Critical | 9.8 `AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H` | CWE-306, CWE-284 | Verified; vendor notified 2026-11-25T20:27Z, awaiting response |
+| MCPJUNGLE-2026-01 | High | 8.1 `AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H` (conservative) | CWE-306, CWE-284 | Verified; vendor notified 2026-11-25T20:27Z, awaiting response |
 | MCPJUNGLE-2026-02 | Medium-Low | ~4.3 `AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N` | CWE-863 | Verified by code path; lower priority |
 
 ## The bug, simply

@@ -9,6 +9,12 @@ Message-IDs and sha256 of sent archives.
 
 ## Notes
 
+- The emailed report carried **CVSS 9.8** (`AC:L`). It was re-scored to **8.1**
+  (`AC:H`) on 2026-11-29 after review: exploitation needs an instance that has
+  not been initialized, which is not attacker-controlled. The subject line above
+  is the one actually sent and is left unchanged; the `.eml` is the record of
+  what the vendor received.
+
 - Subject: "Security vulnerability report — unauthenticated `POST /init`
   allows remote takeover and RCE (Critical, CVSS 9.8)"
 - Attachment: `mcpjungle-init-rce-cve-ready.zip`

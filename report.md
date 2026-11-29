@@ -5,7 +5,7 @@
 | **Project** | mcpjungle/MCPJungle |
 | **Verified on** | `main` @ `5676b76` (2026-11-19, post-release `0.4.7`) |
 | **Affected** | All versions exposing `POST /init` (enterprise-mode bootstrap); verified at HEAD |
-| **Severity** | **Critical** — CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H ≈ **9.8** |
+| **Severity** | **High** — CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H ≈ **8.1** (conservative; `AC:H` because an uninitialized instance is required. With `AC:L` the same vector scores 9.8.) |
 | **CWE** | CWE-306 Missing Authentication for Critical Function · CWE-284 Improper Access Control |
 | **Status** | Verified end-to-end against a live instance (PoC below) |
 
