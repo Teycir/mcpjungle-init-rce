@@ -30,7 +30,8 @@ the research even if the same issue is reported again.
 ## Independent timestamps
 
 - Wayback Machine snapshot 2026-12-02T20:26:05Z: <https://web.archive.org/web/20261202202605/https://github.com/Teycir/mcpjungle-init-rce>
-- Software Heritage save requested 2026-12-02T20:24:55Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718651/>
+- Software Heritage full visit 2026-12-02T21:00:16Z: `swh:1:snp:c32eb25be9e289c2c2a840b530d2703e54e22f5d` — <https://archive.softwareheritage.org/swh:1:snp:c32eb25be9e289c2c2a840b530d2703e54e22f5d>
+- Archived Wayback capture committed under `priority-anchors/` (sha256 pinned in `priority-anchors/VERIFY.md`); its SHA-1 Base32 equals the CDX digest `TE4DRUJPTDEVVY2TCGX3UIY2O6ZVF3KD`.
 
 ## Not claimed
 
