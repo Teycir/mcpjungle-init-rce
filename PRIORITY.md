@@ -30,7 +30,7 @@ the research even if the same issue is reported again.
 ## Independent timestamps
 
 - Wayback Machine snapshot 2026-12-02T20:26:05Z: <https://web.archive.org/web/20261202202605/https://github.com/Teycir/mcpjungle-init-rce>
-- Software Heritage save requested 2026-12-02T20:24:55Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718651/\>
+- Software Heritage save requested 2026-12-02T20:24:55Z; task pending at time of writing: <https://archive.softwareheritage.org/api/1/origin/save/2718651/>
 
 ## Not claimed
 
