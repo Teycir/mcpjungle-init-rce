@@ -16,6 +16,11 @@ Message-IDs and sha256 of sent archives.
   submission and as its public reference. Publication is ahead of the
   2026-11-29T20:27Z vendor follow-up date; no vendor response had been
   received, and the decision to publish was the reporter's.
+- **Status/deadline email sent 2026-12-02** to `disclosure@vulncheck.com` for case
+  `4782edc1-919c-4078-a925-0b14740c70fb`: no CVE reservation and no written status;
+  reply requested by **2026-12-04T12:00:00Z** to confirm, decline or redirect. The
+  email states MITRE will be asked as CNA of last resort if no reservation is
+  confirmed. Assignment only — vendor coordination was not requested. No reply recorded.
 - **VulnCheck is the only CNA involved.** No other CNA has been contacted and no
   CVE ID has been requested anywhere else, so there is no duplicate assignment
   request to disclose on the VulnCheck form.
