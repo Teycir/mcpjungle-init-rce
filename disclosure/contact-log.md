@@ -20,7 +20,11 @@ Message-IDs and sha256 of sent archives.
   `4782edc1-919c-4078-a925-0b14740c70fb`: no CVE reservation and no written status;
   reply requested by **2026-12-04T12:00:00Z** to confirm, decline or redirect. The
   email states MITRE will be asked as CNA of last resort if no reservation is
-  confirmed. Assignment only — vendor coordination was not requested. No reply recorded.
+  confirmed. Assignment only — vendor coordination was not requested. **Reply received 2026-12-02.**
+- **VulnCheck replied 2026-12-02** (Josh Bressers, Vulnerability Analyst): substantial
+  backlog; "We will issue IDs for your submissions when we get to them in our queue";
+  asked that no deadlines be set. No reservation, no ETA, no decline — the case is
+  claimed, so the MITRE fallback is parked and the 2026-12-04 deadline is moot.
 - **VulnCheck is the only CNA involved.** No other CNA has been contacted and no
   CVE ID has been requested anywhere else, so there is no duplicate assignment
   request to disclose on the VulnCheck form.
