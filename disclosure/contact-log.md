@@ -24,7 +24,7 @@ Message-IDs and sha256 of sent archives.
 - **VulnCheck replied 2026-12-02** (Josh Bressers, Vulnerability Analyst): substantial
   backlog; "We will issue IDs for your submissions when we get to them in our queue";
   asked that no deadlines be set. No reservation, no ETA, no decline — the case is
-  claimed, so the MITRE fallback is parked and the 2026-12-04 deadline is moot.
+  claimed, no reply will be sent; the MITRE CNA-LR submission proceeds at 2026-12-04T12:00Z with this reply quoted.
 - **VulnCheck is the only CNA involved.** No other CNA has been contacted and no
   CVE ID has been requested anywhere else, so there is no duplicate assignment
   request to disclose on the VulnCheck form.
