@@ -1,0 +1,85 @@
+{
+  "schema": "cve-repo-advisory/1",
+  "repo": "Teycir/mcpjungle-init-rce",
+  "as_of": "2026-12-07",
+  "source_of_truth": "This repository's own files. Null means not recorded here; never infer or invent values.",
+  "title": "MCPJungle: unauthenticated POST /init takeover -> admin token -> RCE (MCPJUNGLE-2026-01)",
+  "product": {
+    "name": "mcpjungle/MCPJungle",
+    "upstream": "https://github.com/mcpjungle/MCPJungle"
+  },
+  "summary": "The public `POST /init` bootstrap endpoint needs no authentication and, on an uninitialized instance, returns a valid admin token (enterprise mode) or permanently disables auth (development mode). Admin access allows registering STDIO MCP servers, i.e. command execution as the service user.",
+  "affected": "v0.1.11 (2025-07-06) through current main (see cve-submission/range-verification.txt); verified @ 5676b76a7ea206b7fe2d7a74ec2c6eb12cc3d5c8; latest release 0.4.7",
+  "fix_status": "NOT FIXED: upstream main 632edcdd (2026-11-29) re-verified 2026-12-02 (FIX_STATUS.md)",
+  "cwe": [
+    "CWE-284",
+    "CWE-306",
+    "CWE-863"
+  ],
+  "findings": [
+    {
+      "id": "MCPJUNGLE-2026-01",
+      "title": "Unauthenticated /init -> admin token -> RCE via STDIO server registration",
+      "severity": "High",
+      "cvss_version": "3.1",
+      "cvss_score": 8.1,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-306",
+        "CWE-284"
+      ],
+      "cve": null,
+      "status": "Verified end-to-end; unfixed",
+      "note": "Scored conservatively (AC:H, needs an uninitialized instance) instead of 9.8"
+    },
+    {
+      "id": "MCPJUNGLE-2026-02",
+      "title": "REST API ignores `Enabled` flags",
+      "severity": "Medium-Low",
+      "cvss_version": "3.1",
+      "cvss_score": 4.3,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cve": null,
+      "status": "Verified by code path; lower priority; not in primary submission",
+      "note": "Score shown as ~4.3 in README"
+    }
+  ],
+  "cve": {
+    "ids": [],
+    "status": "None assigned (PRIORITY.md)"
+  },
+  "related_cves": [],
+  "disclosure": "Vendor emailed 2026-11-25T20:27:40Z (no response); VulnCheck case 4782edc1-919c-4078-a925-0b14740c70fb acknowledged ('logged for review'), no CVE ID reserved; repo public since 2026-11-29T14:36Z",
+  "status": "No CVE assigned; unfixed upstream; VulnCheck case open.",
+  "notes": [],
+  "files": {
+    "readme": "README.md",
+    "reports": [
+      "report.md"
+    ],
+    "status_records": [
+      "PRIORITY.md",
+      "FIX_STATUS.md"
+    ],
+    "poc": [
+      "pocs/"
+    ],
+    "evidence": [
+      "evidence/"
+    ],
+    "submission": [
+      "cve-submission/"
+    ],
+    "disclosure": [
+      "disclosure/"
+    ],
+    "assigned_cve_records": [],
+    "checksums": [
+      "cve-submission/SHA256SUMS",
+      "evidence/SHA256SUMS"
+    ]
+  }
+}
