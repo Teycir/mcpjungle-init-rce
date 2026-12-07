@@ -2,14 +2,14 @@
   "schema": "cve-repo-advisory/1",
   "repo": "Teycir/mcpjungle-init-rce",
   "as_of": "2026-12-07",
-  "source_of_truth": "This repository's own files. Null means not recorded here; never infer or invent values.",
+  "source_of_truth": "This repository's own files, and the published CVE record for the CVE ID, affected range and fixed version. Null means not recorded here; never infer or invent values.",
   "title": "MCPJungle: unauthenticated POST /init takeover -> admin token -> RCE (MCPJUNGLE-2026-01)",
   "product": {
     "name": "mcpjungle/MCPJungle",
     "upstream": "https://github.com/mcpjungle/MCPJungle"
   },
   "summary": "The public `POST /init` bootstrap endpoint needs no authentication and, on an uninitialized instance, returns a valid admin token (enterprise mode) or permanently disables auth (development mode). Admin access allows registering STDIO MCP servers, i.e. command execution as the service user.",
-  "affected": "v0.1.11 (2025-07-06) through current main (see cve-submission/range-verification.txt); verified @ 5676b76a7ea206b7fe2d7a74ec2c6eb12cc3d5c8; latest release 0.4.7",
+  "affected": "CVE record: 0.1.11 through 0.4.7. Repository verification: v0.1.11 (2025-07-06) through current main (see cve-submission/range-verification.txt); verified @ 5676b76a7ea206b7fe2d7a74ec2c6eb12cc3d5c8; latest release 0.4.7",
   "fix_status": "NOT FIXED: upstream main 632edcdd (2026-11-29) re-verified 2026-12-02 (FIX_STATUS.md)",
   "cwe": [
     "CWE-284",
@@ -28,7 +28,7 @@
         "CWE-306",
         "CWE-284"
       ],
-      "cve": null,
+      "cve": "CVE-2026-145359",
       "status": "Verified end-to-end; unfixed",
       "note": "Scored conservatively (AC:H, needs an uninitialized instance) instead of 9.8"
     },
@@ -48,13 +48,17 @@
     }
   ],
   "cve": {
-    "ids": [],
-    "status": "None assigned (PRIORITY.md)"
+    "ids": [
+      "CVE-2026-145359"
+    ],
+    "status": "Published 2026-12-04 by VulnCheck, credited to teycirb; covers MCPJUNGLE-2026-01. Source: https://www.cve.org/CVERecord?id=CVE-2026-145359"
   },
   "related_cves": [],
-  "disclosure": "Vendor emailed 2026-11-25T20:27:40Z (no response); VulnCheck case 4782edc1-919c-4078-a925-0b14740c70fb acknowledged ('logged for review'), no CVE ID reserved; repo public since 2026-11-29T14:36Z",
-  "status": "No CVE assigned; unfixed upstream; VulnCheck case open.",
-  "notes": [],
+  "disclosure": "As recorded before publication: Vendor emailed 2026-11-25T20:27:40Z (no response); VulnCheck case 4782edc1-919c-4078-a925-0b14740c70fb acknowledged ('logged for review'), no CVE ID reserved; repo public since 2026-11-29T14:36Z",
+  "status": "CVE-2026-145359 published 2026-12-04; record states no fixed version.",
+  "notes": [
+    "The CVE ID comes from the published CVE record. Where README.md, PRIORITY.md or other files here say none is assigned, they predate the record."
+  ],
   "files": {
     "readme": "README.md",
     "reports": [
